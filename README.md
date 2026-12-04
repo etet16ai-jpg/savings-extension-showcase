@@ -1,7 +1,6 @@
 # Zolit: a price-comparison Chrome extension, plus "Today's Numbers" data service
 
 > **Showcase repository.** Screenshots and a technical walkthrough only. The source code is kept in a private repository.
-> "Zolit" is a working name and may change before release.
 
 ![Zolit](docs/images/08-promo.png)
 
